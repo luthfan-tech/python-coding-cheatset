@@ -18,3 +18,4 @@ Evaluation & Type Checking:
 x = 5
 print(type(x))             # Output: <class 'int'>
 print(isinstance(x, int))  # Output: True
+
