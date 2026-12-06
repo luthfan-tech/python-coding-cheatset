@@ -1,37 +1,89 @@
-# 🐍 Python Core Mastery: Comprehensive Developer Guide
+# Python Coding Cheatsheet
 
-Welcome to my Python learning outpost. This repository serves as a highly organized, clean-room reference manual for core Python concepts, built-in functions, syntax blueprints, and engineering conventions. 
+A personal collection of beginner-friendly Python reference notes covering core syntax, control flow, functions, file handling, OOP, and virtual environments.
 
-*Inspired by and structured after CodeWithHarry's foundational framework.*
-
----
-
-## 📌 Table of Contents
-* [1. Introduction & Installation](#1-introduction--installation)
-* [2. Variables & Core Data Types](#2-variables--core-data-types)
-* [3. Operators & Precedence](#3-operators--precedence)
-* [4. Control Flow & Conditionals](#4-control-flow--conditionals)
-* [5. Functions & Advanced Parameters](#5-functions--advanced-parameters)
-* [6. Exception Handling](#6-exception-handling)
-* [7. File Processing](#7-file-processing)
-* [8. Object-Oriented Programming (OOP)](#8-object-oriented-programming-oop)
-* [9. Module Management & Virtual Environments](#9-module-management--virtual-environments)
+*Inspired by CodeWithHarry's Python notes.*
 
 ---
 
-## 🚀 1. Introduction & Installation
+## Table of Contents
 
-### Environment Setup
-To download and deploy the compiler, visit [python.org/downloads](https://python.org/downloads). Verify your runtime environment pathing using the terminal:
+1. [Introduction & Installation](#introduction--installation)
+2. [Variables & Core Data Types](notes/01-variables-and-data-types.md)
+3. [Operators & Precedence](notes/02-operators-and-precedence.md)
+4. [Control Flow & Conditionals](notes/03-control-flow-and-conditionals.md)
+5. [Functions & Parameters](notes/04-functions-and-parameters.md)
+6. [Exception Handling](notes/05-exception-handling.md)
+7. [File Processing](notes/06-file-processing.md)
+8. [Object-Oriented Programming (OOP)](notes/07-object-oriented-programming.md)
+9. [Module Management & Virtual Environments](notes/08-modules-and-virtual-environments.md)
+
+---
+
+## Introduction & Installation
+
+Download Python (3.10+ recommended for `match`/`case` examples) from [python.org/downloads](https://www.python.org/downloads), then verify it in your terminal:
 
 ```bash
 python --version
 python3 --version
 py --version
+```
 
-The Initial Execution:
-# 1.Create a file named main.py
+### Quick Test
+
+Create a file named `main.py`:
+
+```python
 print("Hello, World!")
+```
 
-# 2.Run the application execution stream directly:
+Run it:
+
+```bash
 python main.py
+```
+
+---
+
+## Tech Stack / Format
+
+- **Markdown** notes with **Python 3.10+** code examples (no dependencies or build step)
+
+---
+
+## Setup & Usage
+
+1. Clone the repository (or browse the files directly on GitHub):
+   ```bash
+   git clone https://github.com/luthfan-tech/python-coding-cheatset.git
+   cd python-coding-cheatset
+   ```
+2. Open any file in `notes/` to read the snippets, or test examples locally using `python`.
+
+---
+
+## Project Structure
+
+```text
+python-coding-cheatset/
+├── notes/
+│   ├── 01-variables-and-data-types.md
+│   ├── 02-operators-and-precedence.md
+│   ├── 03-control-flow-and-conditionals.md
+│   ├── 04-functions-and-parameters.md
+│   ├── 05-exception-handling.md
+│   ├── 06-file-processing.md
+│   ├── 07-object-oriented-programming.md
+│   └── 08-modules-and-virtual-environments.md
+├── .gitignore
+└── README.md
+```
+
+---
+
+## Screenshots / Demo
+
+<!-- TODO: Optional — add a screenshot of rendered notes or sample terminal output -->
+
+- **Rendered Cheatsheet Preview:** `![Python Notes Preview](path/to/screenshot-preview.png)`
